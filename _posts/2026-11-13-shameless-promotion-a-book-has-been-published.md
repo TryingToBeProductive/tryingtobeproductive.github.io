@@ -11,5 +11,6 @@ If you're interested, click the link below. If you already have a Kindle subscri
 
 Thank you for indulging my shameless self-promotion.
 
-[Read it free with Kindle+]<https://www.amazon.com/dp/B0HR7RJ5J5>
-[Buy the paperback]<https://www.amazon.com/dp/B0HR7T1JPK>
+Read it free with Kindle+ → <https://www.amazon.com/dp/B0HR7RJ5J5>
+
+Buy the paperback → <https://www.amazon.com/dp/B0HR7T1JPK>
