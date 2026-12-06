@@ -1,0 +1,18 @@
+---
+layout: post
+title: Mental Barrier
+date: 2026-12-01 08:25:25 +0000
+---
+*Estimated Reading Time : 4min*
+
+One of the worst realizations you could have is finding out that your fears and limitations were simply all in your head. When you discover a mental barrier, the first thought that comes to mind is how much easier things would have been if you had known about it sooner. Considering all the possible types of blind spots, identifying and removing self-limiting beliefs is one of the quickest ways to make progress.
+
+Typically, there are two approaches to overcoming incorrect assumptions: passive and active. "Broaden your horizons" and "See things from a new perspective" are cliché ways of saying that exposure helps you acknowledge your biases. Researching with scrutiny can achieve similar results because it forces you to constantly look for new evidence and finer details, sometimes resulting in your expectations being shattered by unwanted discoveries. On the other hand, active methods involve pushing your limits, questioning assumptions, and testing everything. Sometimes, this even means being deliberately reckless to examine whether a particular precaution is actually necessary.
+
+Double-checking does sound like more work, and indeed, it requires us to slow down. However, when new insights allow you to cut down on further work and improve your processes by accessing new tools and workflows, being paranoid can counterintuitively save time. Furthermore, being able to make progress in areas you didn't think were possible expands your locus of control, which in turn allows for further optimization.
+
+Yet, there is one barrier that needs to be overcome before we can start tackling mental barriers: apathy. Even when people know something is wrong, they may intentionally ignore it or stick to solutions that don't address the root cause. This becomes particularly noticeable when the system we support is the very same system that is working against us. Some might even go as far as trapping themselves in a phantasm to make their fantasies seem "real."
+
+How can we address our self-defeating ignorance when it is itself shielding us from outside influences? By trying to understand where our attachment to the status quo comes from. It might simply be a lack of room to test new protocols, or the surrounding ecosystem might be hostile to unconventional approaches. Other well-known psychological and biological effects might also be at play, such as self-handicapping, Parkinson's law, or energy conservation. Once we understand the causes of our internal resistance, we can help ease our own tension. Allocating extra time and money for experimentation during planning, finding loopholes or exploring alternatives to reduce dependency, recalculating and emphasizing opportunity costs, and cutting down on work are all examples of solutions that address the root causes.
+
+It is already difficult to identify your own mental barriers, and even harder to overcome them because doing so requires time and effort. Nevertheless, it is one of the cheapest ways to improve, so focusing on unknown unknowns can be productive. Yet, the hardest part is unfortunately convincing yourself to get started. Instead of antagonizing yourself for being stubborn, try to make the process easier. Reality already contains plenty of roadblocks to overcome. So don't create more of them; remove the imaginary ones instead. A smoother journey makes it easier to reach your productivity goals.
